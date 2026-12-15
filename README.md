@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Tarık Çukur: backend ve full stack geliştirme">
+  <img src="assets/dragon.svg" width="100%" alt="Tarık Çukur: kod editöründeki satırlara saldıran bloklu kırmızı ejderha">
 </p>
 
 <p align="center">
